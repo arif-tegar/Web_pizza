@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .bg-header {
+            background-image: url(PNG/hero.jpeg);
+            background-size: cover;
+        }
+
+        .bg-shadow {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        @font-face {
+            font-family: 'Playball';
+            src: url('font/Playball/Playball-Regular.ttf');
+        }
+
+        .playball {
+            font-family: 'Playball';
+        }
+
+        .bg-about {
+            background-image: url(PNG/about-us.jpeg)
+        }
+
+        .bg-shadoww {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        .bg-followus {
+            background-image: url(PNG/follow-us.jpeg);
+        }
+
+        .bg-shadowww {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="w-full h-dvh bg-header">
+        <div class="bg-shadow w-full h-full">
+            <!--navbar section-->
+            <div class="w-full flex items-center gap-50 p-10 justify-between">
+
+                <!--logo-->
+                <img src="PNG/logo.png" alt="logo" class="w-40 h-40 rounded-full" />
+                <!--menu-->
+                <div class="text-white font-semibold text-2xl flex flex-wrap gap-6 justify-center">
+                    <span>MENU</span>
+                    <span>CATERING MENU</span>
+                    <span>CONTACT</span>
+                    <span>HIRING</span>
+                </div>
+                <div class="flex gap-5 justify-center">
+                    <!--logo facebook-->
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="white">
+                            <rect width="32" height="32" rx="6" fill="#1877F3" />
+                            <path
+                                d="M22 16.001h-3v8h-4v-8h-2v-3h2v-1.5c0-2.07 1.13-3.5 3.5-3.5h2.5v3h-2c-.28 0-.5.22-.5.5V13h2.5l-.5 3z"
+                                fill="white" />
+                        </svg>
+                    </span>
+
+                    <!--logo instagram-->
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="6" fill="url(#ig-gradient)" />
+                            <defs>
+                                <linearGradient id="ig-gradient" x1="0" y1="0" x2="32" y2="32"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#F58529" />
+                                    <stop offset="0.5" stop-color="#DD2A7B" />
+                                    <stop offset="1" stop-color="#515BD4" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="8" y="8" width="16" height="16" rx="5" stroke="white" stroke-width="2"
+                                fill="none" />
+                            <circle cx="16" cy="16" r="4" stroke="white" stroke-width="2" fill="none" />
+                            <circle cx="21" cy="11" r="1" fill="white" />
+                        </svg>
+                    </span>
+
+
+                    <!--logo tiktok-->
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="6" fill="#000" />
+                            <path
+                                d="M22 13.5v1.2a5.7 5.7 0 0 1-3.2-1.1v5.2a4.2 4.2 0 1 1-4.2-4.2c.2 0 .4 0 .6.1v2.1a2.1 2.1 0 1 0 1.5 2V8.5h2.1c.1 2.1 1.7 3.8 3.7 4z"
+                                fill="#fff" />
+                            <path
+                                d="M22 13.5v1.2a5.7 5.7 0 0 1-3.2-1.1v5.2a4.2 4.2 0 1 1-4.2-4.2c.2 0 .4 0 .6.1v2.1a2.1 2.1 0 1 0 1.5 2V8.5h2.1c.1 2.1 1.7 3.8 3.7 4z"
+                                fill="#25F4EE" fill-opacity="0.7" />
+                            <path
+                                d="M18.8 8.5h2.1c.1 2.1 1.7 3.8 3.7 4v1.2a5.7 5.7 0 0 1-3.2-1.1v5.2a4.2 4.2 0 1 1-4.2-4.2c.2 0 .4 0 .6.1v2.1a2.1 2.1 0 1 0 1.5 2V8.5z"
+                                fill="#FE2C55" fill-opacity="0.7" />
+                        </svg>
+                    </span>
+
+                </div>
+
+            </div>
+            <!--finish navbar section-->
+
+
+            <!--start title section-->
+            <div class="w-full flex justify-center">
+                <div class="flex flex-col items-center">
+                    <div class=" playball text-[100px] text-amber-100 font-bold">PIZZA</div>
+                    <div class="text-[70px] text-white font-bold">DONE RIGHT</div>
+                </div>
+            </div>
+            <!--end title section-->
+        </div>
+    </div>
+
+
+    <!--section lunch spesial-->
+    <div class="w-full bg-white p-20 flex flex-wrap justify-center">
+        <!--section text-->
+        <div class="w-full md:w-1/3 text-center p-5 flex flex-col gap-5">
+            <div class="text-red-600 text-3xl playball">
+                Lunch Specials
+            </div>
+
+            <strong>
+                2 Potong pizza toping tahu dengan irisan daun bawang.
+                Dengan Jus melon Rp 30.000
+            </strong>
+            <span>
+                Pajak 50% (tambahan soft drink)
+            </span>
+            <div class="text-red-600 text-2xl playball ">
+                Limited time
+            </div>
+            <button type="submit" class="bg-red-600 text-white  py-3 mb-4">All Spesial</button>
+        </div>
+        <!-- end section of text-->
+
+        <!-- section image-->
+        <div class="w-full md:w-1/3 p-5 flex justify-center">
+            <img src="PNG/special-lunch.jpeg" alt="spesial launch" class=" size-96 rounded-full">
+
+        </div>
+        <!-- end section image-->
+
+
+    </div>
+    <!--end section lunch spesial-->
+
+    <!--section about us-->
+    <div class="w-full h-dvh bg-about">
+        <div class="bg-shadoww w-full h-full p-30 flex flex-col items-center">
+
+            <div class="text-white text-7xl playball">
+                About Us
+            </div>
+            <div class="text-white text-2xl p-35 gap-5">
+                New York Pizza was changed to 500 Dagrees New York Style Pizzeria in
+                early 2016. The changed was made to separate ourselves from other pizzerias
+                in the area. customers satisfaction is very important to us. We strive to provide our
+                customer with the best food end service possible. One thing you
+            </div>
+
+
+        </div>
+
+    </div>
+    <!--section about us-->
+
+    <!--section hours-->
+    <div class="w-full bg-white p-20 flex flex-wrap justify-center">
+        <div class="text-center p-5 flex flex-col gap-5">
+            <div class="text-red-600 text-7xl playball">
+                Hours
+            </div>
+            <div class="flex flex-wrap gap-10 justify-center text-black text-1xl mt-10">
+
+                <div class="flex flex-col items-center">
+                    <p class="uppercase text-sm font-semibold">Monday - Thursday</p>
+                    <p class="text-lg font-bold">11AM - 9PM</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <p class="uppercase text-sm font-semibold">Friday</p>
+                    <p class="text-lg font-bold">11AM - 11PM</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <p class="uppercase text-sm font-semibold">Suturday</p>
+                    <p class="text-lg font-bold">11AM - 10PM</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <p class="uppercase text-sm font-semibold">Sunday</p>
+                    <p class="text-lg font-bold">CLOSED</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--end section hours-->
+
+    <!--section follow us-->
+    <div class="w-full bg-followus p-50 bg-cover flex flex-wrap bg-center relative justify-center items-center">
+        <div class="bg-shadowww absolute inset-0">
+            <div class="text-center p-5 felx flex-col">
+                <p class="text-white text-7xl playball mt-10">Follow Us</p>
+                <p class="text-white text-2xl">#500degreespizzeria</p>
+            </div>
+            <div class="flex gap-10 p-22 justify-center">
+                <!--Logo acebook-->
+                <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="white">
+                        <rect width="32" height="32" rx="6" fill="#1877F3" />
+                        <path
+                            d="M22 16.001h-3v8h-4v-8h-2v-3h2v-1.5c0-2.07 1.13-3.5 3.5-3.5h2.5v3h-2c-.28 0-.5.22-.5.5V13h2.5l-.5 3z"
+                            fill="white" />
+                    </svg>
+                </span>
+
+
+                <!--Logo Instagram-->
+                <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="6" fill="url(#ig-gradient)" />
+                        <defs>
+                            <linearGradient id="ig-gradient" x1="0" y1="0" x2="32" y2="32"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#F58529" />
+                                <stop offset="0.5" stop-color="#DD2A7B" />
+                                <stop offset="1" stop-color="#515BD4" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="8" y="8" width="16" height="16" rx="5" stroke="white" stroke-width="2" fill="none" />
+                        <circle cx="16" cy="16" r="4" stroke="white" stroke-width="2" fill="none" />
+                        <circle cx="21" cy="11" r="1" fill="white" />
+                    </svg>
+                </span>
+
+
+                <!--Logo TikTok-->
+                <span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="6" fill="#000" />
+                        <path
+                            d="M22 13.5v1.2a5.7 5.7 0 0 1-3.2-1.1v5.2a4.2 4.2 0 1 1-4.2-4.2c.2 0 .4 0 .6.1v2.1a2.1 2.1 0 1 0 1.5 2V8.5h2.1c.1 2.1 1.7 3.8 3.7 4z"
+                            fill="#fff" />
+                        <path
+                            d="M22 13.5v1.2a5.7 5.7 0 0 1-3.2-1.1v5.2a4.2 4.2 0 1 1-4.2-4.2c.2 0 .4 0 .6.1v2.1a2.1 2.1 0 1 0 1.5 2V8.5h2.1c.1 2.1 1.7 3.8 3.7 4z"
+                            fill="#25F4EE" fill-opacity="0.7" />
+                        <path
+                            d="M18.8 8.5h2.1c.1 2.1 1.7 3.8 3.7 4v1.2a5.7 5.7 0 0 1-3.2-1.1v5.2a4.2 4.2 0 1 1-4.2-4.2c.2 0 .4 0 .6.1v2.1a2.1 2.1 0 1 0 1.5 2V8.5z"
+                            fill="#FE2C55" fill-opacity="0.7" />
+                    </svg>
+                </span>
+
+            </div>
+            <!--Footer-->
+            <footer class="bg-red-500 text-center p-30">
+                <p class="text-white text-1xl font-semibold mb-2">6037 SOUTH BLVD CHARLOTTE, NC · 704-554-6601 · 704-554-6602</p>
+                <div class="flex justify-center gap-15 mb-2 text-white text-2xl font-semibold">
+                    <span>MENU</span>
+                    <span>CATERING MENU</span>
+                    <span>CONTACT</span>
+                    <span>HIRING</span>
+                </div>
+                <p class="text-white text-xs">© 500degreespizzeria 2016 · All rights reserved. · Design by DSKY</p>
+            </footer>
+            <!--End Footer-->
+
+        </div>
+    </div>
+    <!--end section follow us-->
+
+</body>
+
+</html>
